@@ -2,6 +2,9 @@
 
 A full-stack web application for managing university cafeteria operations and food waste through centralized student records, menu data, attendance, food preparation, inventory, purchasing, and waste monitoring.
 
+Website link- https://nouriq-cafeteria-web.onrender.com/?utm_source=chatgpt.com
+
+
 <p align="center">
   <strong>University Cafeteria & Food Waste Management System</strong><br />
   React · Vite · Node.js · Express · MySQL
